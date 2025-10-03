@@ -1,0 +1,21 @@
+.root {
+	display: flex;
+	width: 100%;
+	gap: 10px;
+	justify-content: space-between;
+
+	.income {
+		height: 400px;
+		width: 300px;
+		background: #229222;
+		background: linear-gradient(0deg,rgba(34, 146, 34, 1) 0%, rgba(34, 146, 34, 1) 50%, rgba(84, 171, 84, 1) 100%);
+		border-radius: 20px;
+	}
+	.expenses {
+		height: 400px;
+		width: 300px;
+		background: #d43b3b;
+		background: linear-gradient(0deg,rgba(212, 59, 59, 1) 0%, rgba(212, 59, 59, 1) 50%, rgba(195, 84, 84, 1) 100%);
+		border-radius: 20px;
+	}
+}
